@@ -29,3 +29,4 @@
 | 2026-11-24 | Reverse Linked List | 10 |
 | 2026-11-25 | Merge Two Lists | 15 |
 | 2026-11-27 | Linked List Cycle | 20 |
+| 2026-12-02 | Add Two Numbers | 15 |
