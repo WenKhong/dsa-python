@@ -31,3 +31,4 @@
 | 2026-11-27 | Linked List Cycle | 20 |
 | 2026-12-02 | Add Two Numbers | 15 |
 | 2026-12-04 | Copy List with Random Pointer | 25 |
+| 2026-12-06 | Invert Binary Tree | 25 |
