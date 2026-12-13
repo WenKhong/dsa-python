@@ -36,3 +36,5 @@
 | 2026-12-08 | Same Tree | 25 |
 | 2026-12-10 | Diameter of Binary Tree | 30 |
 | 2026-12-11 | Reverse Polish Notation | 30 |
+| 2026-12-13 | Balanced_Binary_Tree | 30 |
+| 2026-12-13 | isSubTree | 30
