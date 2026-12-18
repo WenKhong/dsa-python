@@ -39,3 +39,5 @@
 | 2026-12-13 | Balanced_Binary_Tree | 30 |
 | 2026-12-14 | Lowest Common Ancestor | 30 |
 | 2026-12-16 | Binary Tree Level Order Traversal | 45 |
+| 2026-12-18 | Binary Tree Right Side View | 25 |
+| 2026-12-18 | Count Good Nodes in Binary Tree | 25 |
